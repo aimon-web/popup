@@ -1,0 +1,153 @@
+COMMON CSS ENDS HERE
+* {
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+ul, ol {
+    list-style: none;
+}
+a {
+    text-decoration: none;
+}
+body {
+    font-family: sans-serif;
+}
+.container {
+    width: 1170px;
+    margin: auto;
+}
+.row {
+    display: flex;
+    flex-wrap: wrap;
+}
+.align-center {
+    align-items: center;
+}
+.justify-center {
+    justify-content: center;
+}
+/* COMMON CSS ENDS HERE */
+
+nav {
+    background-color: #121010;
+}
+
+#popup {
+    position: fixed;
+    inset: 0;
+}
+.popupcnt {
+    width: 90%;
+    max-width: 569px;
+    max-height: 90vh;
+    background-color: rgb(169, 169, 169);
+    border-radius: 12px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    transform: translateX(325px) translateY(70px);
+}
+
+.popupleft {
+    margin: 10px 18px;
+}
+.popupleft h1 {
+    font-size: 34px;
+    color:  rgb(93, 124, 62);
+    margin-bottom: 2px;
+}
+.popupleft .sub {
+    display: flex;
+}
+.popupleft .sub p {
+    background-color:  rgb(93, 124, 62);
+    color: white;
+    margin-right: 8px;
+    padding: 3px 7px;
+    border-radius: 5px;
+}
+.popupleft .classes {
+    display: flex;
+    background-color:  rgb(218, 148, 57);
+    border-radius: 10px;
+}
+.popupleft .classes h4 {
+    color: white;
+    font-size: 18px;
+    border-right: 3px double white;
+    margin: 5px 0;
+    padding: 0 14px;
+    
+}
+.popupleft .classes span {
+    color: white;
+    font-size: 12px;
+}
+.popupleft .classes h4:nth-child(3) {
+    border-right: none;
+}
+.popupleft .details h3 {
+    font-size: 18px;
+    color:  rgb(90, 120, 60);
+    margin: 6px 0;
+}
+.popupleft .details {
+    margin-top: 22px;
+}
+.popupleft .details h3:nth-child(1) {
+    font-size: 20px;
+    color:  rgb(72, 100, 45);
+}
+.popupleft .join h3 {
+    background-color:  rgb(72, 100, 45);
+    color: white;
+    font-size: 20px;
+    padding: 12px 23px;
+    margin: 5px 68px 0 0;
+    border-radius: 40px;
+}
+.popupleft .join {
+    margin-top: 20px;
+}
+
+
+
+.popupcnt .popupimg {
+    position: fixed;
+    margin-top: 180px;
+}
+.popupcnt .popupimg img {
+    width: 100%;
+    height: 80%;
+}
+
+
+
+.popupright button {
+    position: relative;
+    right: 76px;
+    top: 24px;
+}
+
+
+
+
+
+
+
+
+.popupcnt .Popbutton{
+    position: absolute;
+    top: 6px;
+    right: 7px;
+    font-size: 15px;
+    border: none;
+    border: 1px solid black;
+    border-radius: 50%;
+    width: 30px;
+    height:28px;
+    background-color:none;
+    cursor: pointer;
+    
+
+}
